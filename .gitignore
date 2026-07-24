@@ -1,0 +1,40 @@
+# Dataset
+*.csv
+*.tsv
+*.json
+*.parquet
+data/
+
+# Model dan checkpoint
+*.pt
+*.pth
+*.ckpt
+models/
+checkpoints/
+runs/
+
+# Cache model dan eksperimen
+.cache/
+huggingface/
+wandb/
+
+# Jupyter dan Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Output
+outputs/
+*.log
+
+# Editor dan sistem operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
